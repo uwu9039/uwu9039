@@ -1,15 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/uwu9039/uwu9039@main/backgrounds/bg-custom.png">
-  <img src="https://cdn.jsdelivr.net/gh/uwu9039/uwu9039@main/backgrounds/bg-custom.png" width="100%" alt="uwu9039 banner">
-</picture>
-
-<br />
-
-### uwu9039
-
-中传数字媒体技术大一。平时写点顺手解决痛点的小插件，偶尔放任 AI 造点离谱但意外好玩的小玩具。
-
-[B站主页](https://space.bilibili.com/472187327) · [把我的主页变成像素 RPG 小镇](https://uwu9039.github.io/repotown/?repo=uwu9039/uwu9039) · 欢迎交流 DSH 插件开发
+<a href="https://uwu9039.github.io/"><img src="./assets/workshop-main.png" width="28%" alt="uwu9039｜中国传媒大学 · 数字媒体技术，进入浮空工坊"></a><a href="https://space.bilibili.com/472187327"><img src="./assets/workshop-bilibili.png" width="18%" alt="B 站主页"></a><a href="https://uwu9039.github.io/"><img src="./assets/workshop-right.png" width="54%" alt="浮空工坊"></a>
 
 ---
 
