@@ -4,9 +4,9 @@
 
 <table>
 <tr>
-<td align="center" width="33%"><b>dsh-unarchive</b><br><a href="https://www.npmjs.com/package/dsh-unarchive"><img src="https://img.shields.io/npm/dm/dsh-unarchive?style=flat-square&amp;label=%E6%9C%88%E4%B8%8B%E8%BD%BD&amp;color=C28B46" alt="dsh-unarchive：npm 月下载量" /></a></td>
-<td align="center" width="33%"><b>dsh-airbag</b><br><a href="https://www.npmjs.com/package/dsh-airbag"><img src="https://img.shields.io/npm/dm/dsh-airbag?style=flat-square&amp;label=%E6%9C%88%E4%B8%8B%E8%BD%BD&amp;color=C28B46" alt="dsh-airbag：npm 月下载量" /></a></td>
-<td align="center" width="34%"><b>主页访客</b><br><img src="https://count.getloli.com/get/@uwu9039?theme=capoo" width="138" alt="访客计数" /></td>
+<td align="center" width="33%"><b>dsh-unarchive</b><br><a href="https://www.npmjs.com/package/dsh-unarchive"><img src="https://img.shields.io/npm/dm/dsh-unarchive?style=flat-square&amp;label=%E6%9C%88%E4%B8%8B%E8%BD%BD&amp;color=C28B46" alt="dsh-unarchive：npm 月下载量" /></a><img src="./assets/readme-width.svg" alt="" width="100%" height="1" /></td>
+<td align="center" width="33%"><b>dsh-airbag</b><br><a href="https://www.npmjs.com/package/dsh-airbag"><img src="https://img.shields.io/npm/dm/dsh-airbag?style=flat-square&amp;label=%E6%9C%88%E4%B8%8B%E8%BD%BD&amp;color=C28B46" alt="dsh-airbag：npm 月下载量" /></a><img src="./assets/readme-width.svg" alt="" width="100%" height="1" /></td>
+<td align="center" width="34%"><b>主页访客</b><br><img src="https://count.getloli.com/get/@uwu9039?theme=capoo" width="138" alt="访客计数" /><img src="./assets/readme-width.svg" alt="" width="100%" height="1" /></td>
 </tr>
 </table>
 
@@ -30,13 +30,13 @@
   <h3>广院通</h3>
   查校园卡、选课和证明怎么办。<br>答案可展开核对原文。<br><br>
   <a href="https://github.com/uwu9039/GuangYuanTongE"><b>查看项目 ↗</b></a> · <a href="https://github.com/uwu9039/cuc-campus-guide">参赛版</a>
-</td>
+<img src="./assets/readme-width.svg" alt="" width="100%" height="1" /></td>
 <td width="50%" valign="top">
   <sub>开发工具</sub>
   <p><a href="https://github.com/uwu9039/dsh-unarchive"><b>dsh-unarchive</b></a> · <a href="https://www.npmjs.com/package/dsh-unarchive">npm ↗</a><br><sub>找回归档会话</sub></p>
   <p><a href="https://github.com/uwu9039/dsh-airbag"><b>dsh-airbag</b></a> · <a href="https://www.npmjs.com/package/dsh-airbag">npm ↗</a><br><sub>防止误粘贴密钥</sub></p>
   <p><a href="https://github.com/uwu9039/TokenViewerExtension"><b>TokenViewer</b> ↗</a><br><sub>在 PowerToys 里查看 Token 用量</sub></p>
-</td>
+<img src="./assets/readme-width.svg" alt="" width="100%" height="1" /></td>
 </tr>
 </table>
 
