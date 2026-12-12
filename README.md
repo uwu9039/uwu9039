@@ -1,33 +1,46 @@
 <a href="https://uwu9039.github.io/"><img src="./assets/workshop-main.png" width="28%" alt="uwu9039｜中国传媒大学 · 数字媒体技术，进入浮空工坊"></a><a href="https://space.bilibili.com/472187327"><img src="./assets/workshop-bilibili.png" width="18%" alt="B 站主页"></a><a href="https://uwu9039.github.io/"><img src="./assets/workshop-right.png" width="54%" alt="浮空工坊"></a>
 
----
+## 项目成绩单
 
-#### 做过的一些东西
+<table>
+<tr>
+<td align="center" width="33%"><b>dsh-unarchive</b><br><a href="https://www.npmjs.com/package/dsh-unarchive"><img src="https://img.shields.io/npm/dm/dsh-unarchive?style=flat-square&amp;label=%E6%9C%88%E4%B8%8B%E8%BD%BD&amp;color=C28B46" alt="dsh-unarchive：npm 月下载量" /></a></td>
+<td align="center" width="33%"><b>dsh-airbag</b><br><a href="https://www.npmjs.com/package/dsh-airbag"><img src="https://img.shields.io/npm/dm/dsh-airbag?style=flat-square&amp;label=%E6%9C%88%E4%B8%8B%E8%BD%BD&amp;color=C28B46" alt="dsh-airbag：npm 月下载量" /></a></td>
+<td align="center" width="34%"><b>主页访客</b><br><img src="https://count.getloli.com/get/@uwu9039?theme=capoo" width="138" alt="访客计数" /></td>
+</tr>
+</table>
 
-| 项目 | 简介 | 语言 / 形态 |
-| :--- | :--- | :--- |
-| **[repotown](https://github.com/uwu9039/repotown)** · [在线试玩](https://uwu9039.github.io/repotown/) | 把任意 GitHub 仓库或 Markdown 变成可逛的 2D 像素 RPG 小镇（全 AI 实验项目，椅子可以坐） | `Canvas` `JS` |
-| **[dsh-unarchive](https://github.com/uwu9039/dsh-unarchive)** · [npm](https://www.npmjs.com/package/dsh-unarchive) | DeepSeek Harness 归档会话回收站——手滑归档后捞会话捞出来的产物 | `JavaScript` |
-| **[dsh-airbag](https://github.com/uwu9039/dsh-airbag)** · [npm](https://www.npmjs.com/package/dsh-airbag) | 防手滑把 API Key 直接粘贴喂给 AI 的安全气囊插件，支持分级拦截与审计 | `TypeScript` |
-| **[TokenViewerExtension](https://github.com/uwu9039/TokenViewerExtension)** | PowerToys 命令面板里的 DeepSeek Token 消耗监视器 | `C#` |
-| **[GuangYuanTongE](https://github.com/uwu9039/GuangYuanTongE)** · [参赛版](https://github.com/uwu9039/cuc-campus-guide) | 中传校园办事向导（广院通） | `Python` |
+## 工坊作品
 
-<details>
-<summary>顺手看眼数据（npm 下载 &amp; GitHub 统计）</summary>
-<br />
-<p align="center">
-  <a href="https://www.npmjs.com/package/dsh-unarchive"><img src="https://img.shields.io/npm/dm/dsh-unarchive?style=flat-square&label=dsh-unarchive" alt="dsh-unarchive npm downloads" /></a>
-  <a href="https://www.npmjs.com/package/dsh-airbag"><img src="https://img.shields.io/npm/dm/dsh-airbag?style=flat-square&label=dsh-airbag" alt="dsh-airbag npm downloads" /></a>
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://stats.justsong.cn/api/github?username=uwu9039&lang=zh-CN&theme=dark">
-    <img src="https://stats.justsong.cn/api/github?username=uwu9039&lang=zh-CN" alt="GitHub Stats" />
-  </picture>
-</p>
-</details>
+<table>
+<tr>
+<td width="46%" align="center" valign="middle"><a href="https://uwu9039.github.io/repotown/"><img src="https://raw.githubusercontent.com/uwu9039/repotown/611b1b1c1b8f17b90711903dc51981e842df38c0/docs/preview-zh.png" width="100%" alt="RepoTown 实机画面：樱花温泉乡" /></a></td>
+<td width="54%" valign="middle">
+  <h3>RepoTown</h3>
+  把 GitHub 仓库变成能逛的像素小镇。<br>能进屋，椅子也真的可以坐。<br><br>
+  <a href="https://uwu9039.github.io/repotown/"><b>在线试玩 ↗</b></a> · <a href="https://github.com/uwu9039/repotown">源码</a>
+</td>
+</tr>
+</table>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+  <sub>校园应用</sub>
+  <h3>广院通</h3>
+  查校园卡、选课和证明怎么办。<br>答案可展开核对原文。<br><br>
+  <a href="https://github.com/uwu9039/GuangYuanTongE"><b>查看项目 ↗</b></a> · <a href="https://github.com/uwu9039/cuc-campus-guide">参赛版</a>
+</td>
+<td width="50%" valign="top">
+  <sub>开发工具</sub>
+  <p><a href="https://github.com/uwu9039/dsh-unarchive"><b>dsh-unarchive</b></a> · <a href="https://www.npmjs.com/package/dsh-unarchive">npm ↗</a><br><sub>找回归档会话</sub></p>
+  <p><a href="https://github.com/uwu9039/dsh-airbag"><b>dsh-airbag</b></a> · <a href="https://www.npmjs.com/package/dsh-airbag">npm ↗</a><br><sub>防止误粘贴密钥</sub></p>
+  <p><a href="https://github.com/uwu9039/TokenViewerExtension"><b>TokenViewer</b> ↗</a><br><sub>在 PowerToys 里查看 Token 用量</sub></p>
+</td>
+</tr>
+</table>
+
+## 贡献轨迹
 
 <p align="center">
   <picture>
@@ -36,8 +49,16 @@
   </picture>
 </p>
 
+<details>
+<summary>GitHub 统计</summary>
+
 <p align="center">
-  <img src="https://count.getloli.com/get/@uwu9039?theme=capoo" alt="visitor counter" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://stats.justsong.cn/api/github?username=uwu9039&lang=zh-CN&theme=dark">
+    <img src="https://stats.justsong.cn/api/github?username=uwu9039&lang=zh-CN" alt="GitHub Stats" />
+  </picture>
 </p>
 
-<p align="center"><sub>求求了来点人吧（） · 真诚地谢谢你的来访口牙！</sub></p>
+</details>
+
+<p align="center"><sub>谢谢你的来访口牙！</sub></p>
