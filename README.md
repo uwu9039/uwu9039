@@ -1,6 +1,6 @@
 <a href="https://uwu9039.github.io/"><img src="./assets/workshop-main.png" width="28%" alt="uwu9039｜中国传媒大学 · 数字媒体技术，进入浮空工坊"></a><a href="https://space.bilibili.com/472187327"><img src="./assets/workshop-bilibili.png" width="18%" alt="B 站主页"></a><a href="https://uwu9039.github.io/"><img src="./assets/workshop-right.png" width="54%" alt="浮空工坊"></a>
 
-## 项目成绩单
+## 项目
 
 <table>
 <tr>
@@ -17,7 +17,7 @@
 <td width="46%" align="center" valign="middle"><a href="https://uwu9039.github.io/repotown/"><img src="https://raw.githubusercontent.com/uwu9039/repotown/611b1b1c1b8f17b90711903dc51981e842df38c0/docs/preview-zh.png" width="100%" alt="RepoTown 实机画面：樱花温泉乡" /></a></td>
 <td width="54%" valign="middle">
   <h3>RepoTown</h3>
-  把 GitHub 仓库变成能逛的像素小镇。<br>能进屋，椅子也真的可以坐。<br><br>
+  把 GitHub 仓库变成能逛的像素小镇。<br>椅子可以坐。<br><br>
   <a href="https://uwu9039.github.io/repotown/"><b>在线试玩 ↗</b></a> · <a href="https://github.com/uwu9039/repotown">源码</a>
 </td>
 </tr>
