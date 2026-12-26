@@ -40,6 +40,37 @@
 </tr>
 </table>
 
+## 开源贡献
+
+<table>
+<tr>
+<td colspan="3" valign="middle">
+  <h3><a href="https://github.com/open-pencil/open-pencil">OpenPencil</a> · 开源设计工具</h3>
+  参与画布渲染、组件插槽与文件保存的修复，三项贡献经维护者整合后进入 <a href="https://github.com/open-pencil/open-pencil/releases/tag/v0.19.0"><b>v0.19.0 正式版 ↗</b></a>。
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+  <sub>Design JSX</sub><br><b>组件插槽</b><br>
+  修复实例内部内容被静默丢弃的问题。<br><br>
+  <a href="https://github.com/open-pencil/open-pencil/pull/2921">原始 PR #2921</a> · <a href="https://github.com/open-pencil/open-pencil/pull/2925">合入 #2925 ↗</a>
+  <img src="./assets/readme-width.svg" alt="" width="100%" height="1" />
+</td>
+<td width="33%" valign="top">
+  <sub>Canvas</sub><br><b>背景模糊</b><br>
+  修复无可见填充图层错误显示背景模糊的问题。<br><br>
+  <a href="https://github.com/open-pencil/open-pencil/pull/2919">原始 PR #2919</a> · <a href="https://github.com/open-pencil/open-pencil/pull/2928">合入 #2928 ↗</a>
+  <img src="./assets/readme-width.svg" alt="" width="100%" height="1" />
+</td>
+<td width="34%" valign="top">
+  <sub>FIG I/O</sub><br><b>文件保存</b><br>
+  修复删除插槽引用组件后文档无法保存的问题。<br><br>
+  <a href="https://github.com/open-pencil/open-pencil/pull/2936">原始 PR #2936</a> · <a href="https://github.com/open-pencil/open-pencil/pull/2962">合入 #2962 ↗</a>
+  <img src="./assets/readme-width.svg" alt="" width="100%" height="1" />
+</td>
+</tr>
+</table>
+
 ## 贡献轨迹
 
 <p align="center">
