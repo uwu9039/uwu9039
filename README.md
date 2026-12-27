@@ -7,7 +7,7 @@
 <td width="46%" align="center" valign="middle"><a href="https://uwu9039.github.io/repotown/"><img src="https://raw.githubusercontent.com/uwu9039/repotown/611b1b1c1b8f17b90711903dc51981e842df38c0/docs/preview-zh.png" width="100%" alt="RepoTown 实机画面：樱花温泉乡" /></a></td>
 <td width="54%" valign="middle">
   <h3>RepoTown</h3>
-  把代码仓库或本地文件夹变成像素小镇。<br>按 <kbd>/</kbd> 找文件，跟着角色走到书架前。<br>椅子也可以坐。<br><br>
+  把代码仓库或本地文件夹变成像素小镇。<br>贴入公开 PR 或提交链接，走到书架前读改动。<br>按 <kbd>/</kbd> 找文件。椅子也可以坐。<br><br>
   <a href="https://uwu9039.github.io/repotown/"><b>在线试玩 ↗</b></a> · <a href="https://uwu9039.github.io/repotown/?town=react-town&amp;library=1&amp;find=fiber">在 React 镇找 Fiber</a> · <a href="https://github.com/uwu9039/repotown">源码</a>
 </td>
 </tr>
@@ -23,8 +23,8 @@
 <img src="./assets/readme-width.svg" alt="" width="100%" height="1" /></td>
 <td width="50%" valign="top">
   <sub>开发工具</sub>
-  <p><a href="https://github.com/uwu9039/dsh-unarchive"><b>dsh-unarchive</b></a> · <a href="https://www.npmjs.com/package/dsh-unarchive">npm ↗</a><br><sub>找回归档会话。源码版可按工作区筛选恢复。</sub></p>
-  <p><a href="https://github.com/uwu9039/dsh-airbag"><b>dsh-airbag</b></a> · <a href="https://www.npmjs.com/package/dsh-airbag">npm ↗</a><br><sub>防止误粘贴密钥</sub></p>
+  <p><a href="https://github.com/uwu9039/dsh-unarchive"><b>dsh-unarchive</b></a> · <a href="https://www.npmjs.com/package/dsh-unarchive">npm ↗</a><br><sub>按项目或标题找回归档会话，预览后恢复。</sub></p>
+  <p><a href="https://github.com/uwu9039/dsh-airbag"><b>dsh-airbag</b></a> · <a href="https://www.npmjs.com/package/dsh-airbag">npm ↗</a><br><sub>粘贴或写入疑似密钥时提醒或拦截。</sub></p>
   <p><a href="https://github.com/uwu9039/TokenViewerExtension"><b>TokenViewer</b></a> · <a href="https://apps.microsoft.com/detail/9PGSWBCSXK32">商店安装 ↗</a><br><sub>在 PowerToys 里查看 Token 用量</sub></p>
 <img src="./assets/readme-width.svg" alt="" width="100%" height="1" /></td>
 </tr>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td><a href="https://uwu9039.github.io/lab/#pygments"><b>Pygments</b> · TOML 续行</a></td>
-<td>区分续行空白和字符串内容 · <a href="https://github.com/pygments/pygments/pull/3817">PR&nbsp;#3817</a></td>
+<td>区分续行空白和字符串内容 · <a href="https://github.com/pygments/pygments/pull/3817"><b>PR&nbsp;#3817 已合并</b></a> · <a href="https://uwu9039.github.io/repotown/?repo=pygments/pygments/commit/6c55a7a2f9d3c106c282eec2b7d298297933e3a5&amp;library=1&amp;find=pygments/lexers/configs.py&amp;open=1&amp;lang=zh">在小镇读补丁</a></td>
 </tr>
 <tr>
 <td><a href="https://uwu9039.github.io/lab/#fabric"><b>Fabric.js</b> · SVG 对齐</a></td>
