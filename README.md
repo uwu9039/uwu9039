@@ -35,17 +35,13 @@
 <table>
 <tr>
 <td width="46%" align="center" valign="middle">
-  <a href="https://uwu9039.github.io/lab/"><img src="https://raw.githubusercontent.com/uwu9039/uwu9039.github.io/3ec649c2ecf41aade84e00d3cbec977556b8e9c9/lab/preview.png" width="100%" alt="开源实验室中的像素地图，旋转视窗后有六个点落在了计算边界外" /></a>
+  <a href="https://uwu9039.github.io/lab/"><img src="https://raw.githubusercontent.com/uwu9039/uwu9039.github.io/affc0a4fbc2054417c8a29e3cd7df545ce7814ed/lab/preview.png" width="100%" alt="开源实验室：Pygments TOML 续行语法高亮补丁预览" /></a>
 </td>
 <td width="54%" valign="middle">
   <h3><a href="https://uwu9039.github.io/lab/">开源实验室 ↗</a></h3>
-  地图上有九个点，按视窗边界筛选却只剩三个。<br>切到补丁，看看另外六个点去哪了。<br><br>
+  TOML 多行字符串换行后，哪些空白还属于字符串？<br>切换已合并的 Pygments 补丁，看看语法高亮的变化。<br><br>
   <a href="https://uwu9039.github.io/lab/"><b>动手试试 ↗</b></a> · <a href="https://github.com/uwu9039/uwu9039.github.io/tree/main/lab">复现步骤</a>
 </td>
-</tr>
-<tr>
-<td><a href="https://uwu9039.github.io/lab/#leaflet?angle=45"><b>Leaflet</b> · 旋转地图</a></td>
-<td>用四个角计算视窗边界 · <a href="https://github.com/Leaflet/Leaflet/pull/10793">PR&nbsp;#10793</a></td>
 </tr>
 <tr>
 <td><a href="https://uwu9039.github.io/lab/#echarts"><b>Apache ECharts</b> · 饼图取整</a></td>
